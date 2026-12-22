@@ -168,7 +168,7 @@ const BANK_DATA = {
   "bankName": "BBVA",
   "bankClabe": "012778004812529846",
   "bankHolder": "FELIX MARTIN LOPEZ",
-  "bankNotes": "No. De Tarjeta:\n4555 1130 1610 4764"
+  "bankNotes": "No. De Cuenta:\n4555 1130 1610 4764"
 };
 
 if (typeof module !== 'undefined' && module.exports) {
